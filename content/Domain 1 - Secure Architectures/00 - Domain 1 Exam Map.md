@@ -82,5 +82,5 @@ Domain 1 is the biggest SAA-C03 domain. Think in three layers: identity, workloa
 
 ---
 
-Related: [[00 - Index]] | [[IAM]] | [[VPC Security]] | [[KMS]]
+Related: [[index|Study home]] | [[IAM]] | [[VPC Security]] | [[KMS]]
 #aws #saa-c03 #domain1 #security

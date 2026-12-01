@@ -41,7 +41,13 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build Quartz
+      - name: Check types
+        run: npx tsc --noEmit
+
+      - name: Test quiz parsing and scoring
+        run: npm run test:quiz
+
+      - name: Build site
         run: npx quartz build
 
       - name: Upload artifact

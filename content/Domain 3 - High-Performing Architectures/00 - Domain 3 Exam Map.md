@@ -84,5 +84,5 @@ Domain 3 is about matching the workload to the right compute, storage, database,
 
 ---
 
-Related: [[00 - Index]] | [[EC2]] | [[CloudFront]] | [[Kinesis]]
+Related: [[index|Study home]] | [[EC2]] | [[CloudFront]] | [[Kinesis]]
 #aws #saa-c03 #domain3 #performance

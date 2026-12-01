@@ -87,5 +87,5 @@ Domain 4 tests whether you can make tradeoffs without breaking requirements. Cos
 
 ---
 
-Related: [[00 - Index]] | [[EC2 Pricing]] | [[S3 Cost Optimization]] | [[Data Transfer Costs]]
+Related: [[index|Study home]] | [[EC2 Pricing]] | [[S3 Cost Optimization]] | [[Data Transfer Costs]]
 #aws #saa-c03 #domain4 #cost-optimization

@@ -1,17 +1,29 @@
-# Quartz v4
+# AWS SAA-C03 Study Site
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+Study notes, architecture examples, and interactive quizzes, built with [Quartz](https://quartz.jzhao.xyz/) and deployed to GitHub Pages.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+## Content
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
+The site includes six practice quizzes with 364 distinct questions, focused domain quizzes, a cross-domain quiz, and the current public study notes. Questions support one or several answers, explicit answer checking, explanations, scoring, per-question retry, and quiz reset. Attempts are saved in the visitor's browser and survive Quartz page navigation and reloads.
 
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
+The Obsidian vault is the source of truth. From this checkout inside the vault:
 
-## Sponsors
+```sh
+npm run sync:content
+npm run sync:content -- --check
+```
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+For a standalone checkout, pass `--source /path/to/AWS` to either command. The sync command copies only the public study folders and root study notes, normalizes quiz markers to unanswered `[c]` / `[ ]` states, updates the study homepage, and removes obsolete files within those managed content scopes. The reference index is included, while bundled course PDFs and sample assets are excluded. It never modifies source notes or imports vault settings, plugins, scratch input, or private attempt state.
+
+## Development
+
+```sh
+npm ci
+npm run test:quiz
+npx tsc --noEmit
+npx quartz build --serve
+```
+
+Pushing to `main` runs the quiz tests, builds the committed `content/`, and deploys the `public/` output through `.github/workflows/deploy.yml`. GitHub Actions does not need access to the parent Obsidian vault.
+
+The quiz transformer is in `quartz/plugins/transformers/quiz.ts`; its browser behavior and styles are in `quartz/components/scripts/quiz.inline.ts` and `quartz/components/styles/quiz.scss`. The site remains a static site; answer keys are included in the page source for self-study, so it is not intended for secure examinations.
