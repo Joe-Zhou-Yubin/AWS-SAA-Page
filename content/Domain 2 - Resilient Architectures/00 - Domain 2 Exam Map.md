@@ -81,5 +81,5 @@ Domain 2 asks whether the architecture keeps working when demand changes, a comp
 
 ---
 
-Related: [[00 - Index]] | [[Elastic Load Balancing]] | [[SQS]] | [[Disaster Recovery]]
+Related: [[index|Study home]] | [[Elastic Load Balancing]] | [[SQS]] | [[Disaster Recovery]]
 #aws #saa-c03 #domain2 #resilience

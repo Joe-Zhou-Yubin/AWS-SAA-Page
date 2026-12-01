@@ -17,7 +17,7 @@ const config: QuartzConfig = {
     },
     locale: "en-US",
     baseUrl: "Joe-Zhou-Yubin.github.io/AWS-SAA-Page",
-    ignorePatterns: ["private", "templates", ".obsidian", "Flashcards", "Quizzes", "Resources"],
+    ignorePatterns: ["private", "templates", ".obsidian", "Flashcards", "**/input.md"],
     defaultDateType: "modified",
     theme: {
       fontOrigin: "googleFonts",
@@ -59,6 +59,7 @@ const config: QuartzConfig = {
       Plugin.CreatedModifiedDate({
         priority: ["frontmatter", "git", "filesystem"],
       }),
+      Plugin.Quiz(),
       Plugin.SyntaxHighlighting({
         theme: {
           light: "github-light",

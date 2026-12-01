@@ -1,10 +1,17 @@
 # AWS Solutions Architect Associate (SAA-C03) - Vault Index
-> Last synced: 2025-05-26
+> Study notes and interactive quizzes for AWS SAA-C03.
 
 ## Quick Links
 - [[TODO]] - Study Checklist & Progress
 - [[01 - Exam Overview]]
 - [[Quizzes/00 - Quiz Index]]
+
+## Practice quizzes
+
+Six practice quizzes with **364 distinct questions**, plus focused domain and cross-domain quizzes. Check answers, review explanations, and save your progress in this browser.
+
+- [[Quizzes/Practice Quiz 1|Start Practice Quiz 1]]
+- [[Quizzes/00 - Quiz Index|Browse all quizzes]]
 
 ## Exam Domains
 
