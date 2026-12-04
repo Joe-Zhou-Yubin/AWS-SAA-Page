@@ -85,6 +85,8 @@ export default (() => {
         <link rel="icon" href={iconPath} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
+        <link rel="manifest" href={joinSegments(baseDir, "manifest.webmanifest")} />
+        <meta name="theme-color" content="#284b63" />
 
         {css.map((resource) => CSSResourceToStyleElement(resource, true))}
         {js

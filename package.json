@@ -12,6 +12,9 @@
     "url": "https://github.com/jackyzha0/quartz.git"
   },
   "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test:offline": "tsx --test scripts/offline.test.mjs",
     "sync:content": "node scripts/sync-content.mjs",
     "test:quiz": "tsx --test quartz/util/quiz.test.ts quartz/util/quiz-content.test.ts quartz/plugins/transformers/quiz-render.test.ts scripts/sync-content.test.mjs",
     "quartz": "./quartz/bootstrap-cli.mjs",
@@ -61,6 +64,7 @@
     "mdast-util-find-and-replace": "^3.0.2",
     "mdast-util-to-hast": "^13.2.1",
     "mdast-util-to-string": "^4.0.0",
+    "mermaid": "11.4.0",
     "micromorph": "^0.4.5",
     "minimatch": "^10.1.1",
     "pixi.js": "^8.15.0",
