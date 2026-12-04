@@ -1,4 +1,5 @@
 import { registerEscapeHandler, removeAllChildren } from "./util"
+import { getFullSlug, pathToRoot } from "../../util/path"
 
 interface Position {
   x: number
@@ -190,10 +191,11 @@ document.addEventListener("nav", async () => {
   const nodes = center.querySelectorAll("code.mermaid") as NodeListOf<HTMLElement>
   if (nodes.length === 0) return
 
-  mermaidImport ||= await import(
-    // @ts-ignore
-    "https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs"
+  const mermaidURL = new URL(
+    `${pathToRoot(getFullSlug(window))}/static/mermaid/mermaid.js`,
+    location.href,
   )
+  mermaidImport ||= await import(mermaidURL.href)
   const mermaid = mermaidImport.default
 
   const textMapping: WeakMap<HTMLElement, string> = new WeakMap()

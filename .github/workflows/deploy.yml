@@ -47,8 +47,11 @@ jobs:
       - name: Test quiz parsing and scoring
         run: npm run test:quiz
 
+      - name: Test offline downloads
+        run: npm run test:offline
+
       - name: Build site
-        run: npx quartz build
+        run: npm run build
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
